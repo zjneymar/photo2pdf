@@ -1,0 +1,90 @@
+# ===================== 核心Python忽略项 =====================
+# Python编译生成的字节码文件（.pyc/.pyo等）
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python 2/3兼容的编译文件
+*.so
+
+# 虚拟环境目录（不同命名的虚拟环境都覆盖）
+venv/
+env/
+ENV/
+.venv/
+.env/
+env.local/
+env.test/
+
+# 分发/打包产物（如PyInstaller打包的exe、wheel包等）
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+*.exe  # 对应你之前打包的照片转PDF工具的exe文件
+*.dll  # 打包exe时生成的动态链接库
+
+# ===================== 开发工具/测试相关 =====================
+# 测试覆盖率文件
+.coverage
+htmlcov/
+.pytest_cache/
+nosetests.xml
+
+# Jupyter Notebook缓存
+.ipynb_checkpoints/
+*.ipynb
+
+# 日志文件（避免提交运行时生成的日志）
+*.log
+logs/
+
+# ===================== 编辑器/IDE配置 =====================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm/IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim编辑器缓存
+*.swp
+*.swo
+
+# ===================== 操作系统相关 =====================
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ===================== 自定义扩展（可选） =====================
+# 环境变量文件（存放敏感信息，如密钥、路径）
+.env
+.env.local
+.env.*.local
+
+# 临时文件
+*.tmp
+*.temp
+
+# 你之前遇到的PDF输出文件（如果不需要提交）
+*.pdf
+
+# 图片素材（如果项目不需要追踪原始图片）
+# *.jpg
+# *.png
