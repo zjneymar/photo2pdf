@@ -17,13 +17,11 @@ env.local/
 env.test/
 
 # 分发/打包产物（如PyInstaller打包的exe、wheel包等）
-dist/
 build/
 *.egg-info/
 *.egg
 *.whl
-*.exe  # 对应你之前打包的照片转PDF工具的exe文件
-*.dll  # 打包exe时生成的动态链接库
+*.dll
 
 # ===================== 开发工具/测试相关 =====================
 # 测试覆盖率文件
